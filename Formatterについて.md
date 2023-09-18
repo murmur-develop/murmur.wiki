@@ -9,4 +9,5 @@
     "editor.formatOnSave": true
   },
 ```
+
 保存時に自動でフォーマットされるようになります
